@@ -3,6 +3,6 @@ image: otel-hero.png
 alt: Collage graphic with symbols in blue and yellow OTel brand colors
 subject: 'New on the OpenTelemetry blog: OpenTelemetry-powered distributed tracing and Kubernetes events in OpenChoreo'
 text: |-
-  Observability has become a platform problem. In our latest post, the OpenChoreo team shows how their Internal Developer Platform, a CNCF Sandbox project, uses the OpenTelemetry Collector to deliver distributed tracing and persistent, enriched Kubernetes events.
+  How do you build observability into an Internal Developer Platform? In our latest post, the OpenChoreo team shows how the OpenTelemetry Collector powers distributed tracing and persistent, enriched Kubernetes events in their CNCF Sandbox project.
 
   https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events/
