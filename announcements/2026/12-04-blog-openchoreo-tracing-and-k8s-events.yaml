@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../schema/announcement.schema.json
+subject: 'New on the OpenTelemetry blog: OpenTelemetry-powered distributed tracing and Kubernetes events in OpenChoreo'
+text: |-
+  OpenTelemetry-powered distributed tracing and Kubernetes events in OpenChoreo
+
+  https://opentelemetry.io/blog/2026/openchoreo-tracing-and-k8s-events/
