@@ -1,0 +1,10 @@
+image: otel-hero.png
+alt: Collage graphic with symbols in blue and yellow OTel brand colors
+subject: Signed OpenTelemetry packages for Linux
+text: |
+  OpenTelemetry system packages for Linux now ship from signed APT and DNF
+  repositories at packages.opentelemetry.io. Install one package, then restart
+  your supported Java, .NET, Node.js, or Python services to instrument them
+  automatically.
+
+  https://opentelemetry.io/blog/2026/packages-opentelemetry-io/
