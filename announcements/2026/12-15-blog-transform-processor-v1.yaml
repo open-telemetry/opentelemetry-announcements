@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../schema/announcement.schema.json
+subject: 'New on the OpenTelemetry blog: Transform processor reaches v1'
+text: |-
+  Transform processor reaches v1
+
+  https://opentelemetry.io/blog/2026/transform-processor-v1/
