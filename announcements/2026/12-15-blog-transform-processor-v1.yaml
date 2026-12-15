@@ -1,6 +1,8 @@
 # yaml-language-server: $schema=../../schema/announcement.schema.json
-subject: 'New on the OpenTelemetry blog: Transform processor reaches v1'
-text: |-
-  Transform processor reaches v1
+image: otel-hero.png
+alt: Collage graphic with symbols in blue and yellow OTel brand colors
+subject: Transform processor marks v1 release
+text: |
+  The OpenTelemetry transform processor has reached v1. This milestone brings stable support for traces, metrics, and logs, with backward compatibility guarantees for configuration, behavior, and the Go API throughout 1.x. 
 
   https://opentelemetry.io/blog/2026/transform-processor-v1/
