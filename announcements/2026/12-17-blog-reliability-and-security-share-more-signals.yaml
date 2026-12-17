@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../schema/announcement.schema.json
+subject: 'New on the OpenTelemetry blog: Reliability and Security Share More Signals Than We Think'
+text: |-
+  Reliability and Security Share More Signals Than We Think
+
+  https://opentelemetry.io/blog/2026/reliability-and-security-share-more-signals/
