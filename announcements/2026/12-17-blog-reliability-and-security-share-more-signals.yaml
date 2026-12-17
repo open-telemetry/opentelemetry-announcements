@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/announcement.schema.json
+image: otel-hero.png
+alt: Collage graphic with symbols in blue and yellow OTel brand colors
+subject: 'Reliability and Security Share More Signals Than We Think'
+text: |
+  Our latest blog explores how #OpenTelemetry metrics, traces, and logs give reliability and security teams a shared starting point for investigating changes, testing explanations, and understanding what the evidence can—and can’t—tell them.
+
+  https://opentelemetry.io/blog/2026/reliability-and-security-share-more-signals/
